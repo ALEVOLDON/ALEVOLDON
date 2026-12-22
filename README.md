@@ -59,38 +59,52 @@ Interactive 3D WebGL nightclub & 24/7 DJ streaming station with real-time audio-
 
 ---
 
-#### <img src="./assets/icons/ai_roadmap.svg" width="18" height="18" align="absmiddle" alt="AI Roadmap" /> [AI Developer Roadmap 2026](https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2026) &nbsp; `⚪ AGENTIC GUIDE`
+#### <img src="./assets/icons/ai_roadmap.svg" width="18" height="18" align="absmiddle" alt="AI Roadmap" /> [AI Developer Roadmap 2027](https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027) &nbsp; `⚪ AGENTIC GUIDE`
 Interactive, privacy-first developer portal covering autonomous agents, MCP servers, and modern AI workflows.
 - **Stack:** `Next.js` · `Tailwind v4` · `PydanticAI` · `Vercel AI SDK` · `Agents`
-- **Actions:** [**Explore Roadmap ↗**](https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2026)
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/full_roadmap_ai_enthusiast_2027/) · [**Explore Repository ↗**](https://github.com/ALEVOLDON/full_roadmap_ai_enthusiast_2027)
 
 ---
 
 #### <img src="./assets/icons/synth.svg" width="18" height="18" align="absmiddle" alt="Web Hero Modular" /> [Web Hero Modular](https://github.com/ALEVOLDON/web-hero-modular) &nbsp; `⚪ 3D AUDIO LAB`
 Real-time 3D Eurorack synthesizer hero experience & interactive audio laboratory with draggable patch cords and parametric knobs.
 - **Stack:** `Three.js` · `GSAP` · `Web Audio API` · `Blender Draco 3D`
-- **Actions:** [**Launch System ↗**](https://github.com/ALEVOLDON/web-hero-modular)
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/web-hero-modular/) · [**Explore Repository ↗**](https://github.com/ALEVOLDON/web-hero-modular)
+
+---
+
+#### <img src="./assets/icons/synth.svg" width="18" height="18" align="absmiddle" alt="Reason Dub Controller" /> [Reason Dub Controller](https://github.com/ALEVOLDON/reason-dub-controller) &nbsp; `⚪ AUDIO + MCP`
+Live 8-channel Dub Techno MIDI sequencer, web console, custom sound bank & MCP workflow for Reason 14 Free.
+- **Stack:** `Python` · `MIDI` · `MCP` · `Reason 14` · `Web Console`
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/reason-dub-controller/) · [**Explore Repository ↗**](https://github.com/ALEVOLDON/reason-dub-controller)
 
 ---
 
 #### <img src="./assets/icons/bot.svg" width="18" height="18" align="absmiddle" alt="Dump Assistant Bot" /> [Dump Assistant Bot](https://github.com/ALEVOLDON/Dump-Assistant-Bot) &nbsp; `⚪ TELEGRAM AI`
 AI assistant bot for Telegram channels: reads posts, analyzes URLs, and engages users with local Ollama LLM fallback.
 - **Stack:** `Node.js` · `Telegram Bot API` · `Ollama` · `OpenAI API`
-- **Actions:** [**View Source ↗**](https://github.com/ALEVOLDON/Dump-Assistant-Bot)
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/Dump-Assistant-Bot/) · [**View Source ↗**](https://github.com/ALEVOLDON/Dump-Assistant-Bot)
 
 ---
 
 #### <img src="./assets/icons/orbit.svg" width="18" height="18" align="absmiddle" alt="Modular Genesis" /> [Modular Genesis](https://github.com/ALEVOLDON/Modular-Genesis) &nbsp; `⚪ AUDIO LAB`
 Open knowledge hub and generative audio laboratory exploring modular synthesis, VCV Rack + Ableton workflows.
 - **Stack:** `Astro` · `VCV Rack` · `Ableton Live` · `Audiovisual Systems`
-- **Actions:** [**Open Archive ↗**](https://github.com/ALEVOLDON/Modular-Genesis)
+- **Actions:** [**Live Demo ↗**](https://modular-genesis.netlify.app/) · [**Open Archive ↗**](https://github.com/ALEVOLDON/Modular-Genesis)
+
+---
+
+#### <img src="./assets/icons/orbit.svg" width="18" height="18" align="absmiddle" alt="AV LAB" /> [AV // LAB](https://github.com/ALEVOLDON/av-portfolio) &nbsp; `⚪ MAX 9 / GLSL`
+Interactive audio-visual portfolio for Cycling '74 Max 9 / Jitter / RNBO with Three.js GLSL shaders and Web Audio / AudioWorklet.
+- **Stack:** `Max 9` · `Jitter` · `RNBO` · `Three.js` · `GLSL` · `AudioWorklet`
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/av-portfolio/) · [**Explore Repository ↗**](https://github.com/ALEVOLDON/av-portfolio)
 
 ---
 
 #### <img src="./assets/icons/cube.svg" width="18" height="18" align="absmiddle" alt="Point Cloud Surface" /> [Point Cloud Surface](https://github.com/ALEVOLDON/point-cloud-surface) &nbsp; `⚪ GENERATIVE 3D`
 Procedural glowing 3D point-cloud and volumetric particle surfaces created with Blender Geometry Nodes and Python.
 - **Stack:** `Python` · `Blender` · `Geometry Nodes` · `Procedural 3D`
-- **Actions:** [**Inspect Mesh ↗**](https://github.com/ALEVOLDON/point-cloud-surface)
+- **Actions:** [**Live Demo ↗**](https://alevoldon.github.io/point-cloud-surface/) · [**Inspect Mesh ↗**](https://github.com/ALEVOLDON/point-cloud-surface)
 
 <p align="center">
   <img src="./assets/icons/divider.svg" width="100%" height="2" alt="Divider" />
